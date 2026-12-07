@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.4.1
+
+Adds Python 3.15 support.
+
 ## v2.4.0
 
 Replaces v2.3.x. The on_setattr coercion approach in 2.3.0–2.3.2 changed assignment behavior and introduced regressions. **Skip 2.3.x entirely.**
